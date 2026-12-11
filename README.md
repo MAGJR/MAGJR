@@ -1,16 +1,34 @@
-## Hi there 👋
+# Marco Antonio Gonzales Junior
 
-<!--
-**MAGJR/MAGJR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor backend com foco em Node.js, TypeScript e C#/.NET. Na CyriusX, lidero decisões de arquitetura e também implemento as soluções, do processamento assíncrono às integrações de produto.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/marco-antonio-gonzales-junior-25b145218/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## AstroLovers: cinco microsserviços, um aplicativo
+
+Projetei a arquitetura e implementei os cinco microsserviços que dão suporte ao app React Native:
+
+| Serviço | O que implementei |
+| --- | --- |
+| **Core** | Onboarding, acesso por plano e exclusão de contas com jobs persistidos em PostgreSQL. |
+| **Feed** | Reposição de recomendações com Redis e BullMQ quando a lista atinge o mínimo, sem recalcular dentro da requisição. |
+| **[Chat](https://github.com/CyriusX/App-Relationship-Chat)** | Mensagens em tempo real com Socket.IO e PostgreSQL. O servidor só confirma o envio depois de gravar a mensagem, para o app não mostrar como enviada uma mensagem que não foi persistida. |
+| **Media** | Uploads de arquivos para o MinIO. |
+| **Notifications** | Caixa de entrada, preferências e processamento assíncrono de eventos. |
+
+## MAG: integrações e ferramentas MCP
+
+Implementei ferramentas MCP customizadas para usar integrações HTTP no runtime e um servidor MCP para gerir e recuperar documentos. Trabalhei nas integrações com Google Ads, Google Search Console, Linear e serviços internos. No billing, usei o ID do evento da Stripe para evitar crédito duplicado no reprocessamento de webhooks.
+
+[Ver release do instalador MAG Companion](https://github.com/CyriusX/MAG-COMPANION/releases/latest)
+
+## ChronosX: recuperação de uploads no agente Windows
+
+Implementei uma fila persistente em SQLite no agente C#/.NET. Se a rede cai, a captura fica pendente e o agente tenta enviar novamente; a confirmação no backend é idempotente. Os arquivos enviados são armazenados no MinIO.
+
+[Ver releases do ChronosX](https://github.com/CyriusX/ChronosX-Releases/releases)
+
+## Mais código público
+
+- **[Second Brain](https://github.com/MAGJR/Second-brain)** — servidor MCP em TypeScript para Obsidian, com sincronização Git, verificação de revisão para evitar sobrescritas e testes de integração.
+- **[Solarfy](https://github.com/MAGJR/solarfy-web-vercel)** — aplicação web com React, Next.js, TypeScript, Tailwind CSS e PostgreSQL.
