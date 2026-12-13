@@ -32,3 +32,8 @@ Implementei uma fila persistente em SQLite no agente C#/.NET. Se a rede cai, a c
 
 - **[Second Brain](https://github.com/MAGJR/Second-brain)** — servidor MCP em TypeScript para Obsidian, com sincronização Git, verificação de revisão para evitar sobrescritas e testes de integração.
 - **[Solarfy](https://github.com/MAGJR/solarfy-web-vercel)** — aplicação web com React, Next.js, TypeScript, Tailwind CSS e PostgreSQL.
+
+
+## [API Products: transações e concorrência no estoque](https://github.com/MAGJR/api-products)
+
+Projeto de portfólio em Node.js, TypeScript, Express e PostgreSQL. Coloquei a criação do pedido, a gravação dos itens e a baixa de estoque na mesma transação. Se uma etapa falha, nenhuma alteração é confirmada. A baixa usa um `UPDATE` condicional para impedir que duas compras levem a última unidade. Os testes de integração verificam o rollback e confirmam que só um dos dois pedidos concorrentes é gravado.
