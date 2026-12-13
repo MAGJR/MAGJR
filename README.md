@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/marco-antonio-gonzales-junior-25b145218/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="https://cyriusx.com/"><img alt="Site da CyriusX" src="https://img.shields.io/badge/CyriusX-243449?style=for-the-badge"></a>
   <a href="https://mag.cyriusx.com/"><img alt="Site da MAG" src="https://img.shields.io/badge/CyriusX-243449?style=for-the-badge"></a>
+   <a href="https://chronosx.cyriusx.com/"><img alt="Site da ChronosX" src="https://img.shields.io/badge/CyriusX-243449?style=for-the-badge"></a>
   <a href="https://github.com/MAGJR/api-products"><img alt="Projeto API Products" src="https://img.shields.io/badge/API%20Products-157A6E?style=for-the-badge"></a>
 </p>
 
