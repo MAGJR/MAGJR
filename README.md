@@ -3,7 +3,8 @@
 <p align="center"><strong>Desenvolvedor Backend · Node.js, TypeScript e C#/.NET</strong><br>APIs, processamento assíncrono e integrações de produto.</p>
 
 <p align="center">
-  <code>Node.js</code> · <code>TypeScript</code> · <code>C#/.NET</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>BullMQ</code>
+  <code>Node.js</code> · <code>TypeScript</code> · <code>C#/.NET</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>BullMQ</code> · <code>Express</code>
+  · <code>NestJs</code> · <code>Distributed Systems</code> 
 </p>
 
 <p align="center">
