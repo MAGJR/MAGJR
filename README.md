@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marco-antonio-gonzales-junior-25b145218/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="https://cyriusx.com/"><img alt="Site da CyriusX" src="https://img.shields.io/badge/CyriusX-243449?style=for-the-badge"></a>
-  <a href="https://mag.cyriusx.com/"><img alt="Site da MAG" src="https://img.shields.io/badge/Mag-243449?style=for-the-badge"></a>
-   <a href="https://chronosx.cyriusx.com/"><img alt="Site da ChronosX" src="https://img.shields.io/badge/CyriusX-243449?style=for-the-badge"></a>
-  <a href="https://github.com/MAGJR/api-products"><img alt="Projeto API Products" src="https://img.shields.io/badge/API%20Products-157A6E?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/marco-antonio-gonzales-junior-25b145218/"><img alt="Perfil no LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQgOWg0djEySDR6TTYgM2EyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6TTExIDloNHYxLjZjLjctMS4xIDEuNy0xLjcgMy0xLjcgMi42IDAgNCAxLjggNCA0LjdWMjFoLTR2LTYuNGMwLTEuNC0uNi0yLjEtMS41LTIuMVMxNSAxMy4yIDE1IDE0LjZWMjFoLTR6Ii8%2BPC9zdmc%2B&amp;logoColor=white"></a>
+  <a href="https://cyriusx.com/"><img alt="Site da CyriusX" src="https://img.shields.io/badge/CyriusX-28384D?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
+  <a href="https://mag.cyriusx.com/"><img alt="Site da MAG" src="https://img.shields.io/badge/MAG-6246AA?style=for-the-badge&amp;logo=probot&amp;logoColor=white"></a>
+  <a href="https://chronosx.cyriusx.com/"><img alt="Site do ChronosX" src="https://img.shields.io/badge/ChronosX-2D5E91?style=for-the-badge&amp;logo=clockify&amp;logoColor=white"></a>
+  <a href="https://github.com/MAGJR/api-products"><img alt="Repositório API Products" src="https://img.shields.io/badge/API%20Products-167566?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ## Sobre mim
@@ -37,13 +37,13 @@ Projetei a arquitetura e implementei os cinco microsserviços que dão suporte a
 
 Implementei ferramentas MCP customizadas para usar integrações HTTP no runtime e um servidor MCP para gerir e recuperar documentos. Trabalhei nas integrações com Google Ads, Google Search Console, Linear e serviços internos. No billing, usei o ID do evento da Stripe para evitar crédito duplicado no reprocessamento de webhooks.
 
-[Ver release do instalador MAG Companion](https://github.com/CyriusX/MAG-COMPANION/releases/latest)
+<a href="https://github.com/CyriusX/MAG-COMPANION/releases/latest"><img alt="Baixar o instalador da MAG Companion" src="https://img.shields.io/badge/Instalador%20MAG%20Companion-6246AA?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 
 ### ChronosX: recuperação de uploads no agente Windows
 
 Implementei uma fila persistente em SQLite no agente C#/.NET. Se a rede cai, a captura fica pendente e o agente tenta enviar novamente; a confirmação no backend é idempotente. Os arquivos enviados são armazenados no MinIO.
 
-[Ver releases do ChronosX](https://github.com/CyriusX/ChronosX-Releases/releases)
+<a href="https://github.com/CyriusX/ChronosX-Releases/releases"><img alt="Ver releases do ChronosX" src="https://img.shields.io/badge/Releases%20ChronosX-2D5E91?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 
 ### [API Products: transações e concorrência no estoque](https://github.com/MAGJR/api-products)
 
