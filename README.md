@@ -13,6 +13,7 @@
   <a href="https://mag.cyriusx.com/"><img alt="Site da MAG" src="https://img.shields.io/badge/MAG-6246AA?style=for-the-badge&amp;logo=probot&amp;logoColor=white"></a>
   <a href="https://chronosx.cyriusx.com/"><img alt="Site do ChronosX" src="https://img.shields.io/badge/ChronosX-2D5E91?style=for-the-badge&amp;logo=clockify&amp;logoColor=white"></a>
   <a href="https://github.com/MAGJR/api-products"><img alt="Repositório API Products" src="https://img.shields.io/badge/API%20Products-167566?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/CyriusX/mag-investing"><img alt="Repositório MAG Investing" src="https://img.shields.io/badge/MAG%20Investing-175D4B?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 ## Sobre mim
@@ -38,6 +39,10 @@ Projetei a arquitetura e implementei os cinco microsserviços que dão suporte a
 Implementei ferramentas MCP customizadas para usar integrações HTTP no runtime e um servidor MCP para gerir e recuperar documentos. Trabalhei nas integrações com Google Ads, Google Search Console, Linear e serviços internos. No billing, usei o ID do evento da Stripe para evitar crédito duplicado no reprocessamento de webhooks.
 
 <a href="https://github.com/CyriusX/MAG-COMPANION/releases/latest"><img alt="Baixar o instalador da MAG Companion" src="https://img.shields.io/badge/Instalador%20MAG%20Companion-6246AA?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+
+### [MAG Investing: dados da CVM e da B3](https://github.com/CyriusX/mag-investing)
+
+Backend em Node.js, TypeScript e Express para ingestão de dados oficiais da CVM e de cotações históricas da B3. A API dispara jobs, e um worker separado processa os arquivos com BullMQ e Redis. Checksums evitam reprocessamentos desnecessários, e os dados normalizados ficam no PostgreSQL. O servidor MCP expõe consultas com fonte e cobertura dos dados. Os testes de ponta a ponta verificam a idempotência da ingestão da CVM.
 
 ### ChronosX: recuperação de uploads no agente Windows
 
